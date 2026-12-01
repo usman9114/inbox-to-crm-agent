@@ -8,6 +8,8 @@ An AI agent that reads your inbox, qualifies leads and updates your CRM automati
 
 *Recorded with a local mock in place of Google Sheets and Slack; n8n, the extractor and the LLM calls are real.*
 
+**Results at a glance (synthetic data):** on 51 labelled synthetic emails, the default `glm-4.5-flash` model gets 100% of intents right and a 95.8% fuzzy field match (85.2% exact) over 237 labelled fields. Details under [Results](#results).
+
 ## The problem
 
 Leads sit unread in shared inboxes, and copying them into the CRM by hand is slow and error-prone. Hot leads get noticed late, and support or invoice mail gets mixed in with them.
